@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project2</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- Bootstap Js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="bootstrap.js">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+    <!-- Js -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+
+    <!-- SwiperJs -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/3db9155662.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <nav>
+        <div class="nav-grid-container">
+
+            <div class="box box1">
+                <button class="hamburger-icon" aria-label="Toggle menu"
+                    style="background:none; border:none; font-size: 30px;" onclick="openMenu()"><i
+                        class="bi bi-list"></i></button>
+
+
+                <div id="fullscreenMenu" class="fullscreen-Menu" style="display: none;">
+                    <button class="close-btn" onclick="closeMenu()"><i class="bi bi-x-lg"></i></button>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Collections</a></li>
+                        <li>Shop</li>
+                        <li>Accessories</li>
+                        <li>#Trend Now</li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li>Brands</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="box box2">
+                <button class="search-icon" style="background:none; border:none; font-size: 20px;">
+                    <i class="bi bi-search" id="search-icon"></i>
+                </button>
+
+                <!-- Search Bar -->
+                <div id="searchBox" class="search-bar">
+                    <input type="text" class="space" placeholder="Search for a Product  ...">
+
+                </div>
+            </div>
+
+
+            <div class="box box3"><img src="logo/logo1.webp" alt=""></div>
+
+
+            <div class="box box4"><button class="user-icon" style="background: none; border: none; font-size: 30px;"><i
+                        class="bi bi-person"></i></button></div>
+
+
+            <div class="box box5">
+                <button class="cart-icon" style="background: none; border: none; font-size: 25px;"><i
+                        class="bi bi-bag"></i>
+                    <span class="badge-icon  badge rounded-oval bg-danger">0
+                        <span class="visually-hidden">Items in Cart</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+
+    </nav>
+
+
+<div class="aboutus-container" id="about">
+    <div class="aboutbox1"></div>
+    <div class="aboutbox2">
+        <h1>About Us</h1>
+    </div>
+    <div class="aboutbox3"></div>
+</div>
+
+
+<div class="about-container">
+    <div class="aboutusbox1">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id accusantium temporibus iure in architecto nesciunt sapiente possimus impedit autem obcaecati. Corrupti rerum cupiditate, dolore saepe expedita ullam soluta dicta eius?Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequatur necessitatibus architecto quis illo, reprehenderit ducimus aperiam harum saepe delectus nulla fugiat incidunt vel nisi voluptates sint expedita eius assumenda ipsa.</p>
+    </div>
+    <div class="aboutusbox2"><img src="products/product1.jpg" alt=""></div>
+</div>
+</body>
+</html>
